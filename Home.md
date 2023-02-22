@@ -1,1 +1,1 @@
-Welcome to the Carol42 wiki!
+In this Wiki you'll find out how I've created my GitHub profile and which resources I've used to enhance it.
